@@ -1,0 +1,5 @@
+pyrofork>=2.3,<3
+TgCrypto>=1.2.5
+pymongo>=4.9,<5
+aiohttp>=3.9,<4
+tzdata

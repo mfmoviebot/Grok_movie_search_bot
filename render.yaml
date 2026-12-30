@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: movie-filter-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /health
+    envVars:
+      - {key: PYTHON_VERSION, value: 3.12.3}
+      - {key: BOT_TOKEN, sync: false}
+      - {key: API_ID, sync: false}
+      - {key: API_HASH, sync: false}
+      - {key: OWNER_ID, sync: false}
+      - {key: MONGO_URI, sync: false}
+      - {key: DATABASE_NAME, value: movie_filter_bot}
+      - {key: ADMIN_CONTACT, sync: false}
+      - {key: DB_CHANNELS, sync: false}

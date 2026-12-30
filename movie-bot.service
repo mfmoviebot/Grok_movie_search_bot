@@ -1,0 +1,13 @@
+[Unit]
+Description=Movie Filter Bot
+After=network-online.target
+
+[Service]
+User=moviebot
+WorkingDirectory=/opt/movie-filter-bot
+ExecStart=/opt/movie-filter-bot/.venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
